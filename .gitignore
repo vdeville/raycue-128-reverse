@@ -3,3 +3,4 @@ __pycache__/
 *.pcap
 *.apk
 .DS_Store
+.idea/
